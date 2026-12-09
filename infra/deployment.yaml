@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rules
+  namespace: gitops30
+  labels:
+    app: rules
+    org.bstu.course: RSIOT
+    org.bstu.variant: "30"
+    org.bstu.slug: 230248-v30
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: rules
+  template:
+    metadata:
+      labels:
+        app: rules
+        org.bstu.course: RSIOT
+        org.bstu.variant: "30"
+        org.bstu.slug: 230248-v30
+    spec:
+      containers:
+        - name: rules
+          image: ghcr.io/ykrll/rules:bootstrap
+          ports:
+            - containerPort: 8110
