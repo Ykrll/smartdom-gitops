@@ -23,6 +23,6 @@ spec:
     spec:
       containers:
         - name: rules
-          image: ghcr.io/ykrll/rules:d122120295113a91b45931bd5405af392d105f7c
+          image: ghcr.io/ykrll/rules:doesnotexist
           ports:
             - containerPort: 8110
