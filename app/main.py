@@ -1,7 +1,7 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
-VERSION = "rules v1"
+VERSION = "rules v2"
 
 
 class Handler(BaseHTTPRequestHandler):
